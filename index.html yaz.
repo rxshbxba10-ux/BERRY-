@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BERRY</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090909;color:white;font-family:Arial,sans-serif}
+header{text-align:center;padding:35px 15px;border-bottom:1px solid #333}
+h1{font-size:48px;letter-spacing:9px;margin:0;color:#e9a4bd}
+header p{color:#aaa}
+main{max-width:650px;margin:65px auto;padding:20px;text-align:center}
+h2{font-size:30px}
+p{color:#bbb;line-height:1.8}
+.links{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-top:35px}
+a{color:white;text-decoration:none;border:1px solid #e9a4bd;padding:14px 24px;border-radius:25px}
+a:hover{background:#e9a4bd;color:black}
+footer{text-align:center;color:#777;padding:30px}
+</style>
+</head>
+<body>
+<header>
+<h1>BERRY</h1>
+<p>Kendi yolum. Kendi dünyam.</p>
+</header>
+<main>
+<h2>Hoş Geldin!</h2>
+<p>Benim dünyama hoş geldin. Burası benim kişisel alanım.</p>
+<div class="links">
+<a href="https://www.instagram.com/" target="_blank">Instagram</a>
+<a href="https://www.tiktok.com/" target="_blank">TikTok</a>
+</div>
+</main>
+<footer>© 2026 BERRY</footer>
+</body>
+</html>
